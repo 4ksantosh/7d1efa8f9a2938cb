@@ -1,0 +1,205 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:32.06,0:00:33.89,Default,,0,0,0,,-[gasp]\N-[growls]
+Dialogue: 0,0:00:33.97,0:00:35.85,Default,,0,0,0,,Wait...
+Dialogue: 0,0:00:35.93,0:00:37.81,Default,,0,0,0,,[ethereal music playing]
+Dialogue: 0,0:00:40.43,0:00:42.14,Default,,0,0,0,,Huh?
+Dialogue: 0,0:00:42.22,0:00:44.01,Default,,0,0,0,,[evil laughter]
+Dialogue: 0,0:00:45.97,0:00:48.10,Default,,0,0,0,,[rock music plays]
+Dialogue: 0,0:01:03.97,0:01:05.97,Default,,0,0,0,,{\i1}♪ More than meets the eye ♪{\i0}
+Dialogue: 0,0:01:08.01,0:01:10.59,Default,,0,0,0,,[Cheetor] What is the Allspark\Nlike? Hmm...
+Dialogue: 0,0:01:10.68,0:01:12.64,Default,,0,0,0,,The Allspark is like...
+Dialogue: 0,0:01:12.72,0:01:15.80,Default,,0,0,0,,-The Allspark!\N-Ah yes, of course.
+Dialogue: 0,0:01:15.89,0:01:18.43,Default,,0,0,0,,It would be very similar to\Nitself, I imagine.
+Dialogue: 0,0:01:18.51,0:01:20.97,Default,,0,0,0,,And how did you get here,\NCheetor?
+Dialogue: 0,0:01:21.06,0:01:24.94,Default,,0,0,0,,For some time, I was one with\Nthe Allspark...
+Dialogue: 0,0:01:25.01,0:01:28.55,Default,,0,0,0,,[Cheetor] Until I was called back\Nand given this form.
+Dialogue: 0,0:01:28.64,0:01:31.60,Default,,0,0,0,,At first, I wondered\Nwhy I was the only one
+Dialogue: 0,0:01:31.68,0:01:33.89,Default,,0,0,0,,the Allspark brought to\Nthis world.
+Dialogue: 0,0:01:33.97,0:01:38.22,Default,,0,0,0,,And then I realized I was to be\Nthe Allspark's Guardian.
+Dialogue: 0,0:01:38.31,0:01:41.14,Default,,0,0,0,,For untold years I\Ntravelled with the Allspark,
+Dialogue: 0,0:01:41.22,0:01:43.39,Default,,0,0,0,,as it created GroundBridges.
+Dialogue: 0,0:01:43.47,0:01:46.10,Default,,0,0,0,,And then one day, I saw you\NBumblebee,
+Dialogue: 0,0:01:46.18,0:01:48.72,Default,,0,0,0,,performing a strange ritual in\Nthe desert.
+Dialogue: 0,0:01:48.81,0:01:51.73,Default,,0,0,0,,I have been watching all\Nof you ever since.
+Dialogue: 0,0:01:51.81,0:01:54.02,Default,,0,0,0,,Always fighting one another.
+Dialogue: 0,0:01:54.10,0:01:56.56,Default,,0,0,0,,I hoped that you would\Nsettle your differences so
+Dialogue: 0,0:01:56.64,0:01:59.43,Default,,0,0,0,,I could bring you to the\NAllspark.
+Dialogue: 0,0:01:59.51,0:02:03.84,Default,,0,0,0,,-And now Megatron has the Allspark.\N-And Vector Sigma.
+Dialogue: 0,0:02:03.93,0:02:05.64,Default,,0,0,0,,Vector Sigma?
+Dialogue: 0,0:02:05.72,0:02:08.18,Default,,0,0,0,,{\i1}Vector Sigma can be used to{\i0}\N{\i1}program the Allspark{\i0}
+Dialogue: 0,0:02:08.26,0:02:12.30,Default,,0,0,0,,{\i1}to produce life by design.{\i0}\N{\i1}Whatever the user wishes.{\i0}
+Dialogue: 0,0:02:12.39,0:02:14.68,Default,,0,0,0,,Megatron is now the user.
+Dialogue: 0,0:02:14.76,0:02:17.64,Default,,0,0,0,,And his wishes are not good.
+Dialogue: 0,0:02:17.72,0:02:19.64,Default,,0,0,0,,Not good? Are you kidding me?
+Dialogue: 0,0:02:19.72,0:02:21.89,Default,,0,0,0,,Megatron's a total maniac!
+Dialogue: 0,0:02:21.97,0:02:24.85,Default,,0,0,0,,Then I have failed as Guardian\Nof the Allspark:
+Dialogue: 0,0:02:24.93,0:02:28.60,Default,,0,0,0,,-my sole purpose!\N-Don't be too hard on yourself.
+Dialogue: 0,0:02:28.68,0:02:31.10,Default,,0,0,0,,We'll get it back, Cheets.
+Dialogue: 0,0:02:31.18,0:02:33.72,Default,,0,0,0,,We cannot allow Megatron\Nto have both
+Dialogue: 0,0:02:33.81,0:02:36.23,Default,,0,0,0,,the Allspark and Vector Sigma.
+Dialogue: 0,0:02:36.31,0:02:38.27,Default,,0,0,0,,We must stop Megatron!
+Dialogue: 0,0:02:39.51,0:02:41.84,Default,,0,0,0,,I will not allow Starscream
+Dialogue: 0,0:02:41.93,0:02:45.68,Default,,0,0,0,,to have both the Allspark and\NVector Sigma!
+Dialogue: 0,0:02:45.76,0:02:48.47,Default,,0,0,0,,We must stop Starscream!
+Dialogue: 0,0:02:51.10,0:02:52.85,Default,,0,0,0,,[evil laughter]
+Dialogue: 0,0:02:52.93,0:02:55.64,Default,,0,0,0,,No one can stop me!
+Dialogue: 0,0:02:55.72,0:02:58.14,Default,,0,0,0,,Nova Storm, you saw Megatron
+Dialogue: 0,0:02:58.22,0:03:01.85,Default,,0,0,0,,completely terminate me.\NDid you not?
+Dialogue: 0,0:03:01.93,0:03:04.85,Default,,0,0,0,,-Yes sir!\N-But here I am!
+Dialogue: 0,0:03:04.93,0:03:07.64,Default,,0,0,0,,My spark is very much alive!
+Dialogue: 0,0:03:07.72,0:03:09.85,Default,,0,0,0,,-Right, Thundercracker?\N-[Thundercracker gasps]
+Dialogue: 0,0:03:09.93,0:03:13.10,Default,,0,0,0,,I think so.\NI mean, yes sir!
+Dialogue: 0,0:03:13.18,0:03:15.10,Default,,0,0,0,,Mine is the only spark
+Dialogue: 0,0:03:15.18,0:03:18.39,Default,,0,0,0,,to travel to the Allspark\Nand return!
+Dialogue: 0,0:03:18.47,0:03:22.47,Default,,0,0,0,,I have mingled with the wisdom\Nof the ages!
+Dialogue: 0,0:03:22.56,0:03:25.14,Default,,0,0,0,,And now, my Seekers,
+Dialogue: 0,0:03:25.22,0:03:28.18,Default,,0,0,0,,I understand what I must do.
+Dialogue: 0,0:03:28.26,0:03:30.14,Default,,0,0,0,,I will liberate all bots
+Dialogue: 0,0:03:30.22,0:03:31.68,Default,,0,0,0,,and free their sparks
+Dialogue: 0,0:03:31.76,0:03:36.05,Default,,0,0,0,,so they become one with the\NAllspark forever!
+Dialogue: 0,0:03:36.14,0:03:38.60,Default,,0,0,0,,Do you mean terminate\Neveryone?
+Dialogue: 0,0:03:38.68,0:03:41.76,Default,,0,0,0,,Thus I will end this\Nmillennia-long war
+Dialogue: 0,0:03:41.85,0:03:44.18,Default,,0,0,0,,and bring peace to all.
+Dialogue: 0,0:03:45.85,0:03:47.64,Default,,0,0,0,,Acid Storm. Thrust.\NThundercracker.
+Dialogue: 0,0:03:47.72,0:03:49.72,Default,,0,0,0,,We need to leave now.
+Dialogue: 0,0:03:49.81,0:03:52.14,Default,,0,0,0,,Something's happened to him.
+Dialogue: 0,0:03:52.22,0:03:55.68,Default,,0,0,0,,-Megatron broke more than just his body.\N-You're wrong.
+Dialogue: 0,0:03:55.76,0:03:58.55,Default,,0,0,0,,Starscream is more than what he\Nwas before.
+Dialogue: 0,0:04:00.26,0:04:02.34,Default,,0,0,0,,[evil laughter]
+Dialogue: 0,0:04:04.31,0:04:06.02,Default,,0,0,0,,Behold...
+Dialogue: 0,0:04:06.10,0:04:08.73,Default,,0,0,0,,the power of the Allspark!
+Dialogue: 0,0:04:09.89,0:04:11.72,Default,,0,0,0,,[maniacal laughter]
+Dialogue: 0,0:04:12.85,0:04:14.64,Default,,0,0,0,,[ethereal music playing]
+Dialogue: 0,0:04:20.43,0:04:22.60,Default,,0,0,0,,[armor whirring]
+Dialogue: 0,0:04:26.64,0:04:29.39,Default,,0,0,0,,-[gasp]\N-You see?
+Dialogue: 0,0:04:29.47,0:04:31.35,Default,,0,0,0,,[metallic whirring]
+Dialogue: 0,0:04:37.01,0:04:38.97,Default,,0,0,0,,Hahahahaha!
+Dialogue: 0,0:04:42.01,0:04:45.59,Default,,0,0,0,,Where is he? Can you find\Nthe Allspark?
+Dialogue: 0,0:04:45.68,0:04:49.06,Default,,0,0,0,,No. But I can find Starscream by\Nanother means.
+Dialogue: 0,0:04:49.14,0:04:51.77,Default,,0,0,0,,Vector Sigma has a unique\Nfrequency.
+Dialogue: 0,0:04:51.85,0:04:52.68,Default,,0,0,0,,[growls]
+Dialogue: 0,0:04:53.76,0:04:55.55,Default,,0,0,0,,[drums beating]
+Dialogue: 0,0:04:57.97,0:05:00.68,Default,,0,0,0,,[alarm sounding]
+Dialogue: 0,0:05:00.76,0:05:04.22,Default,,0,0,0,,{\i1}Megatron.{\i0}\N{\i1}We have come for the Allspark.{\i0}
+Dialogue: 0,0:05:04.31,0:05:06.77,Default,,0,0,0,,{\i1}And we will not leave without it.{\i0}
+Dialogue: 0,0:05:06.85,0:05:09.81,Default,,0,0,0,,-Prime.\N-You must hold off the Autobots.
+Dialogue: 0,0:05:09.89,0:05:13.81,Default,,0,0,0,,-I am close to locating Vector Sigma.\N-Errhh!
+Dialogue: 0,0:05:15.26,0:05:18.18,Default,,0,0,0,,Decepticons!\NAttack!
+Dialogue: 0,0:05:19.64,0:05:21.89,Default,,0,0,0,,[aggressive growls and grunts]
+Dialogue: 0,0:05:21.97,0:05:24.18,Default,,0,0,0,,Autobots, advance!
+Dialogue: 0,0:05:24.26,0:05:26.01,Default,,0,0,0,,[angry bellows]
+Dialogue: 0,0:05:28.64,0:05:30.68,Default,,0,0,0,,-[lasers beaming]\N-[fighting grunts]
+Dialogue: 0,0:05:32.97,0:05:34.97,Default,,0,0,0,,-[bombs blasting]\N-[heavy footsteps]
+Dialogue: 0,0:05:40.85,0:05:42.60,Default,,0,0,0,,-[gasp]\N-[evil chuckle]
+Dialogue: 0,0:05:42.68,0:05:44.76,Default,,0,0,0,,-[angry growls]\N-[gasps] Oh!
+Dialogue: 0,0:05:44.85,0:05:47.35,Default,,0,0,0,,-Heh.\N-[roaring]
+Dialogue: 0,0:05:47.43,0:05:49.60,Default,,0,0,0,,Grimlock chomp you!
+Dialogue: 0,0:05:50.14,0:05:52.52,Default,,0,0,0,,Ahhhhh!
+Dialogue: 0,0:05:52.60,0:05:53.60,Default,,0,0,0,,Ha!
+Dialogue: 0,0:05:56.01,0:05:57.89,Default,,0,0,0,,C'mon, we have to find the\NAllspark
+Dialogue: 0,0:05:57.97,0:06:00.64,Default,,0,0,0,,while Optimus and the others\Nkeep the Decepticons busy.
+Dialogue: 0,0:06:01.47,0:06:04.43,Default,,0,0,0,,Got any feelies, Cheetor?
+Dialogue: 0,0:06:04.51,0:06:06.43,Default,,0,0,0,,[ethereal ringing]
+Dialogue: 0,0:06:07.76,0:06:10.09,Default,,0,0,0,,I do not sense its presence.
+Dialogue: 0,0:06:10.18,0:06:12.35,Default,,0,0,0,,I cannot understand why.
+Dialogue: 0,0:06:12.43,0:06:15.01,Default,,0,0,0,,Perhaps the Allspark has\Nabandoned me.
+Dialogue: 0,0:06:15.10,0:06:17.35,Default,,0,0,0,,That's not true, Cheetor.
+Dialogue: 0,0:06:17.43,0:06:19.93,Default,,0,0,0,,The Allspark would never abandon\Nany of us.
+Dialogue: 0,0:06:20.01,0:06:22.76,Default,,0,0,0,,You have to keep trying.
+Dialogue: 0,0:06:22.85,0:06:26.06,Default,,0,0,0,,-[ethereal tune]\N-It must be here somew--
+Dialogue: 0,0:06:26.14,0:06:28.27,Default,,0,0,0,,Check it out!
+Dialogue: 0,0:06:30.01,0:06:33.26,Default,,0,0,0,,I'm so tired of fighting\NAutobots.
+Dialogue: 0,0:06:33.35,0:06:35.98,Default,,0,0,0,,We better not let anyone see us here.
+Dialogue: 0,0:06:36.06,0:06:38.77,Default,,0,0,0,,Don't worry.\NWe won't tell anyone!
+Dialogue: 0,0:06:38.85,0:06:41.43,Default,,0,0,0,,Found the Moon Cheetah!
+Dialogue: 0,0:06:41.51,0:06:43.30,Default,,0,0,0,,Ugh! Get them!
+Dialogue: 0,0:06:43.39,0:06:45.39,Default,,0,0,0,,I don't think so!
+Dialogue: 0,0:06:45.47,0:06:47.30,Default,,0,0,0,,[fire blasting]
+Dialogue: 0,0:06:47.39,0:06:49.72,Default,,0,0,0,,[impact grunts]
+Dialogue: 0,0:06:49.81,0:06:51.60,Default,,0,0,0,,Aaahhh!
+Dialogue: 0,0:06:53.68,0:06:56.89,Default,,0,0,0,,Cheetor, we have to keep moving!
+Dialogue: 0,0:06:58.97,0:07:00.80,Default,,0,0,0,,Cheetor!
+Dialogue: 0,0:07:00.89,0:07:03.14,Default,,0,0,0,,[ethereal humming]
+Dialogue: 0,0:07:03.22,0:07:04.72,Default,,0,0,0,,I must speak with both
+Dialogue: 0,0:07:04.81,0:07:07.39,Default,,0,0,0,,Optimus Prime and Megatron.
+Dialogue: 0,0:07:09.10,0:07:10.10,Default,,0,0,0,,Now!
+Dialogue: 0,0:07:15.01,0:07:16.89,Default,,0,0,0,,[machine beeping]
+Dialogue: 0,0:07:18.18,0:07:20.14,Default,,0,0,0,,[zapping and beeping]
+Dialogue: 0,0:07:20.22,0:07:22.30,Default,,0,0,0,,[Vector Sigma whirring]
+Dialogue: 0,0:07:23.26,0:07:24.64,Default,,0,0,0,,[alarm ringing]
+Dialogue: 0,0:07:24.72,0:07:26.22,Default,,0,0,0,,-Acid Storm!\N-[gasps]
+Dialogue: 0,0:07:26.31,0:07:28.23,Default,,0,0,0,,When will Vector Sigma be ready?
+Dialogue: 0,0:07:29.22,0:07:32.05,Default,,0,0,0,,I don't know!\NI'm doing my best.
+Dialogue: 0,0:07:32.14,0:07:35.27,Default,,0,0,0,,[Starscream] You helped Shockwave\Ninvestigate this device.
+Dialogue: 0,0:07:35.35,0:07:36.89,Default,,0,0,0,,I was his assistant!
+Dialogue: 0,0:07:36.97,0:07:38.85,Default,,0,0,0,,He never told me anything\Nreally important!
+Dialogue: 0,0:07:38.93,0:07:41.81,Default,,0,0,0,,I can do this, but I need time.
+Dialogue: 0,0:07:41.89,0:07:45.27,Default,,0,0,0,,Time is the fire in which we all burn!
+Dialogue: 0,0:07:45.35,0:07:47.27,Default,,0,0,0,,Do it now!
+Dialogue: 0,0:07:47.35,0:07:49.77,Default,,0,0,0,,If I am not careful Vector Sigma\Ncould make the Allspark
+Dialogue: 0,0:07:49.85,0:07:52.60,Default,,0,0,0,,produce something... horrible.
+Dialogue: 0,0:07:52.68,0:07:53.68,Default,,0,0,0,,[gasp]
+Dialogue: 0,0:07:55.72,0:07:58.26,Default,,0,0,0,,Hmm?
+Dialogue: 0,0:07:58.35,0:08:00.64,Default,,0,0,0,,-[evil laughter]\N-[bang]
+Dialogue: 0,0:08:01.64,0:08:03.10,Default,,0,0,0,,[metallic screeching]
+Dialogue: 0,0:08:03.18,0:08:05.22,Default,,0,0,0,,-Ugh!\N-[thud]
+Dialogue: 0,0:08:05.31,0:08:07.69,Default,,0,0,0,,-[gasps]\N-Slipstream,
+Dialogue: 0,0:08:07.76,0:08:11.30,Default,,0,0,0,,you cannot steal the Allspark\Nfrom me!
+Dialogue: 0,0:08:11.39,0:08:13.77,Default,,0,0,0,,Do your worst, Starscream!
+Dialogue: 0,0:08:13.85,0:08:15.56,Default,,0,0,0,,You don't understand
+Dialogue: 0,0:08:15.64,0:08:18.39,Default,,0,0,0,,what I can do with the Allspark!
+Dialogue: 0,0:08:18.47,0:08:20.85,Default,,0,0,0,,But you will.
+Dialogue: 0,0:08:22.81,0:08:24.73,Default,,0,0,0,,-[jets soaring]\N-[lasers firing]
+Dialogue: 0,0:08:27.22,0:08:28.89,Default,,0,0,0,,[fighting grunts]
+Dialogue: 0,0:08:28.97,0:08:31.14,Default,,0,0,0,,Argh!
+Dialogue: 0,0:08:31.22,0:08:32.97,Default,,0,0,0,,[growls]
+Dialogue: 0,0:08:35.81,0:08:38.31,Default,,0,0,0,,[fighting grunts and growls]
+Dialogue: 0,0:08:38.39,0:08:40.31,Default,,0,0,0,,-[weapons clanging]\N-[effort grunts]
+Dialogue: 0,0:08:41.81,0:08:44.27,Default,,0,0,0,,[weapons clashing]
+Dialogue: 0,0:08:44.35,0:08:46.23,Default,,0,0,0,,[intense roaring]
+Dialogue: 0,0:08:50.06,0:08:52.94,Default,,0,0,0,,Stop! There is no point to this!
+Dialogue: 0,0:08:53.01,0:08:55.22,Default,,0,0,0,,The Allspark is not here!
+Dialogue: 0,0:08:55.31,0:08:58.39,Default,,0,0,0,,But Starscream took the Allspark!
+Dialogue: 0,0:08:58.47,0:09:01.22,Default,,0,0,0,,Starscream did not steal it for me.
+Dialogue: 0,0:09:01.31,0:09:03.44,Default,,0,0,0,,He stole it for himself!
+Dialogue: 0,0:09:03.51,0:09:06.59,Default,,0,0,0,,How is that traitor even still alive?
+Dialogue: 0,0:09:06.68,0:09:08.43,Default,,0,0,0,,I fear it is my doing.
+Dialogue: 0,0:09:08.51,0:09:10.14,Default,,0,0,0,,I found him alone on the Moon.
+Dialogue: 0,0:09:10.22,0:09:12.51,Default,,0,0,0,,He must have followed me through\Nthe GroundBridge.
+Dialogue: 0,0:09:12.60,0:09:15.39,Default,,0,0,0,,Fool! You have no idea
+Dialogue: 0,0:09:15.47,0:09:17.89,Default,,0,0,0,,what you have unleashed!
+Dialogue: 0,0:09:17.97,0:09:20.51,Default,,0,0,0,,[metallic whistling]
+Dialogue: 0,0:09:20.60,0:09:22.48,Default,,0,0,0,,[machine beeping]
+Dialogue: 0,0:09:24.47,0:09:26.97,Default,,0,0,0,,[machine whirring]
+Dialogue: 0,0:09:27.06,0:09:28.73,Default,,0,0,0,,Lord Starscream...
+Dialogue: 0,0:09:28.81,0:09:32.39,Default,,0,0,0,,-Vector Sigma is ready.\N-At last!
+Dialogue: 0,0:09:32.47,0:09:34.85,Default,,0,0,0,,You're lucky to be here!
+Dialogue: 0,0:09:34.93,0:09:38.43,Default,,0,0,0,,You will witness the beginning\Nof a new era!
+Dialogue: 0,0:09:38.51,0:09:40.80,Default,,0,0,0,,My era!
+Dialogue: 0,0:09:45.01,0:09:47.14,Default,,0,0,0,,[machine beeping and whirring]
+Dialogue: 0,0:09:51.81,0:09:53.73,Default,,0,0,0,,[electric buzzing]
+Dialogue: 0,0:09:54.18,0:09:55.85,Default,,0,0,0,,Ahh...
+Dialogue: 0,0:09:55.93,0:09:58.22,Default,,0,0,0,,It is happening!
+Dialogue: 0,0:09:58.31,0:10:00.77,Default,,0,0,0,,-[currents whirring]\N-[ethereal chanting]
+Dialogue: 0,0:10:10.81,0:10:12.77,Default,,0,0,0,,[ethereal humming]
+Dialogue: 0,0:10:14.43,0:10:16.47,Default,,0,0,0,,Rahhh!
+Dialogue: 0,0:10:16.56,0:10:18.52,Default,,0,0,0,,They're here...
+Dialogue: 0,0:10:18.60,0:10:20.81,Default,,0,0,0,,Come! Yes!
+Dialogue: 0,0:10:21.60,0:10:23.35,Default,,0,0,0,,Come to me!
+Dialogue: 0,0:10:23.43,0:10:25.51,Default,,0,0,0,,[evil laughter]
+Dialogue: 0,0:10:25.60,0:10:28.35,Default,,0,0,0,,My children!
+Dialogue: 0,0:10:28.43,0:10:29.43,Default,,0,0,0,,No!
+Dialogue: 0,0:10:31.01,0:10:36.30,Default,,0,0,0,,♪♪
+Dialogue: 0,0:10:38.76,0:10:40.97,Default,,0,0,0,,{\i1}♪ More than meets the eye ♪{\i0}
